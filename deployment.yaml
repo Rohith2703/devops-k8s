@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: devops-app
-        image: rohith2703/devops-app:v1
+        image: rohith2703/devops-app:v2
         imagePullPolicy: Always
         ports:
         - containerPort: 3000
